@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f1df">
+  <title>纸鸢逐春 · 风筝小游戏 · 鸢野</title>
+  <meta name="description" content="纸鸢逐春小游戏：45 秒内左右移动纸鸢接住 12 朵金花，躲开雷云、集齐扎糊绘放四艺印章，支持键盘与触屏操作。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="鸢野 · 潍坊风筝文化馆" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="纸鸢逐春 · 风筝小游戏 · 鸢野" />
+  <meta property="og:description" content="纸鸢逐春小游戏：45 秒内左右移动纸鸢接住 12 朵金花，躲开雷云、集齐扎糊绘放四艺印章，支持键盘与触屏操作。" />
+  <meta property="og:image" content="images/spring.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"纸鸢逐春 · 风筝小游戏 · 鸢野","description":"纸鸢逐春小游戏：45 秒内左右移动纸鸢接住 12 朵金花，躲开雷云、集齐扎糊绘放四艺印章，支持键盘与触屏操作。","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"鸢野 · 潍坊风筝文化馆"}}</script>
+  <link rel="icon" href="images/yuan.svg">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/glossary.css">
+  <link rel="stylesheet" href="css/game.css">
+  <script defer src="js/site.js"></script>
+  <script defer src="js/studio.js"></script>
+    <script defer src="js/glossary.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body id="top" class="game">
+  <header><div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="鸢野首页"><img src="images/yuan.svg" alt=""><img src="images/wordmark.webp" alt="鸢野"></a>
+    <nav aria-label="主导航" id="nav">
+      <a href="index.html">首页</a><a href="craft.html">四艺工坊</a><a href="gallery.html">风筝图鉴</a><a href="history.html">纸鸢小史</a><a href="game.html" aria-current="page">风筝小游戏</a><a href="quiz.html">趣味问答</a>
+          <a href="glossary.html">术语词典</a>
+    </nav>
+    <div class="actions">
+      <button type="button" class="sound" aria-pressed="false" aria-label="开关风声与游戏音效"><svg aria-hidden="true" class="icon wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-7v4"/></svg><span>听风</span></button>
+      <a href="fly.html" class="try"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="m3 8 14-5 4 10-13 5Zm0 0 18 5M17 3 8 18c-1 3 3 4 5 2s4-1 4 1"/></svg>放飞纸鸢</a>
+      <button type="button" class="menu" aria-label="切换导航" aria-expanded="false" aria-controls="nav"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2"><path d="M2 7h20M2 17h20"/></svg></button>
+    </div>
+  </div></header>
+  <audio id="wind" preload="none" loop><source src="media/wind.mp3" type="audio/mpeg" /><source src="media/wind.wav" type="audio/wav" /></audio>
+  <main id="main">
+    <section class="wrap lobby" aria-label="游戏准备">
+      <div class="pitch">
+        <div class="headline"><span class="eyebrow">风筝小游戏 · 45 秒挑战</span><h1><img src="images/chase.webp" alt="纸鸢逐春"></h1></div>
+        <div class="guide">
+          <p>左右移动纸鸢，接住 <b>12 朵金花</b>，集齐四艺印章。</p>
+          <ul class="legend">
+            <li><img id="gold" src="images/blossom.svg" alt="">金花加分</li>
+            <li><img id="storm" src="images/thunder.svg" alt="">躲开雷云</li>
+            <li><img id="jade" src="images/guard.svg" alt="">护盾挡雷</li>
+          </ul>
+        </div>
+        <div class="fleet" role="group" aria-label="选择你的风筝">
+          <button data-id="swallow" aria-pressed="true" title="牡丹沙燕"><img src="images/swallow.webp" alt="牡丹沙燕"></button>
+          <button data-id="butterfly" aria-pressed="false" title="花间彩蝶"><img src="images/butterfly.webp" alt="花间彩蝶"></button>
+          <button data-id="fish" aria-pressed="false" title="锦尾金鱼"><img src="images/fish.webp" alt="锦尾金鱼"></button>
+          <button data-id="cicada" aria-pressed="false" title="碧翼鸣蝉"><img src="images/cicada.webp" alt="碧翼鸣蝉"></button>
+          <button data-id="lantern" aria-pressed="false" title="莲纹宫灯"><img src="images/lantern.webp" alt="莲纹宫灯"></button>
+        </div>
+        <div class="launch-row"><button class="btn" id="go" disabled>开始挑战<svg width="19" height="19" viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2 20 11 5 20Z" fill="currentColor"/></svg></button><button class="rules-link" id="learn">玩法说明</button></div>
+        <div class="tip"><span class="key-guide"><kbd>←</kbd> <kbd>→</kbd> 切换风道　·　</span>点击或左右拖动控制纸鸢</div>
+      </div>
+      <figure class="cover">
+        <div class="halo"></div><img class="flock" src="images/flock.svg" alt="">
+        <svg class="cord" aria-hidden="true" viewBox="0 0 640 500"><path d="M320 216C269 447 25 308 38 447S190 424 19 467C-160 510 -23 774 -430 715" fill="none" stroke="#394238" stroke-width="1.3"/></svg>
+        <img id="heroKite" src="images/swallow.webp" alt="">
+        <img class="bud b1" src="images/blossom.svg" alt=""><img class="bud b2" src="images/blossom.svg" alt=""><img class="bud b3" src="images/blossom.svg" alt="">
+        <figcaption aria-live="polite" id="kiteName">牡丹沙燕</figcaption>
+      </figure>
+    </section>
+    <section id="arena" aria-label="纸鸢逐春游戏区" hidden>
+      <div class="hud">
+        <div class="stats"><div><small>得分</small><strong id="score">0</strong></div><div><small>金花</small><strong id="total">0</strong><span>/12</span></div></div>
+        <div class="clock"><b id="seconds">45</b> 秒 <span id="phase">微风</span></div>
+        <div class="buttons"><div id="lives" role="img" aria-label="剩余 3 条命"><i></i><i></i><i></i></div><button id="pause" type="button" aria-label="暂停游戏" title="暂停（空格）"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="4"><path d="M6 2v16m8-16v16"/></svg></button></div>
+        <div class="timer-track"><div></div></div>
+      </div>
+      <div class="skybox">
+        <canvas id="course" tabindex="0" aria-label="五条风道，方向键或 A D 左右移动，按空格暂停。">请使用支持画布的浏览器。</canvas>
+        <div class="countdown" hidden></div>
+        <div id="toast" aria-live="polite"></div>
+      </div>
+      <div class="deck"><button class="dir" type="button" aria-label="向左一条风道" data-step="-1">←</button>
+        <div class="progress"><div class="chops" aria-label="四艺印章"><i>扎</i><i>糊</i><i>绘</i><i>放</i></div><span id="progressText">每接 3 朵，得 1 枚印章</span></div>
+        <button class="dir" type="button" aria-label="向右一条风道" data-step="1">→</button>
+      </div>
+    </section>
+  </main>
+  <dialog id="rules" aria-labelledby="helpTitle">
+    <h2 id="helpTitle">玩法说明</h2>
+    <p>用 <b>← →</b> 或 <b>A D</b> 切换风道，也可以直接点击或拖动。按空格暂停，离开页面会自动暂停。</p>
+    <p>每朵金花得 10 分；连续接住，每朵多得 2 分，最高 20 分。漏接或受伤会中断连击。</p>
+    <p>每接 3 朵可得一枚印章。45 秒内集齐「扎、糊、绘、放」，并坚持飞到终点，即可通关。</p>
+    <p>你有 3 条命，碰到雷云会失去 1 条。碧色护盾可抵挡一次，不能叠加。每过 15 秒风速提升，记得提前换道。</p>
+    <button class="btn" id="understood">知道了</button>
+  </dialog>
+  <dialog id="summary" aria-labelledby="verdict">
+    <span id="badge"></span><h2 id="verdict"></h2><p id="remark"></p>
+    <div class="report"><span>得分<b id="finalScore"></b></span><span>金花<b id="finalTotal"></b></span><span>最高连击<b id="finalChain"></b></span></div>
+    <div class="chops"><i>扎</i><i>糊</i><i>绘</i><i>放</i></div>
+    <div class="end-actions"><button class="btn" id="again">再来一局</button><button id="back" class="rules-link">重选纸鸢</button></div>
+    <a id="readMore" href="craft.html">到四艺工坊，看看印章里的手艺 →</a>
+  </dialog>
+  <div id="notice" role="status"></div>
+</body></html>

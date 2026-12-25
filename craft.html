@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="zh-CN" class="craftfolio">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f8f4e9" />
+    <title>四艺工坊 · 鸢野</title>
+    <meta name="description" content="潍坊风筝四艺工坊：扎、糊、绘、放四门手艺的分步图解，还能进入 DIY 风筝工坊，亲手选骨架、糊纸、配色、试飞并生成作品卡。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="鸢野 · 潍坊风筝文化馆" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="四艺工坊 · 鸢野" />
+    <meta property="og:description" content="潍坊风筝四艺工坊：扎、糊、绘、放四门手艺的分步图解，还能进入 DIY 风筝工坊，亲手选骨架、糊纸、配色、试飞并生成作品卡。" />
+    <meta property="og:image" content="images/craft.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"四艺工坊 · 鸢野","description":"潍坊风筝四艺工坊：扎、糊、绘、放四门手艺的分步图解，还能进入 DIY 风筝工坊，亲手选骨架、糊纸、配色、试飞并生成作品卡。","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"鸢野 · 潍坊风筝文化馆"}}</script>
+    <link rel="icon" href="images/yuan.svg" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/glossary.css" />
+    <link rel="stylesheet" href="css/popbook.css" />
+    <link rel="stylesheet" href="css/folio.css" />
+    <script defer src="js/site.js"></script>
+    <script defer src="js/studio.js"></script>
+    <script defer src="js/glossary.js"></script>
+    <script defer src="js/popbook.js"></script>
+    <script defer src="js/folio.js"></script>
+  </head>
+  <body id="top" class="craft">
+    <a class="skip" href="#main">跳至正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="鸢野首页">
+          <img src="images/yuan.svg" alt="" />
+          <img src="images/wordmark.webp" alt="鸢野" />
+        </a>
+        <nav aria-label="主导航" id="nav">
+          <a href="index.html">首页</a>
+          <a href="craft.html" aria-current="page">四艺工坊</a>
+          <a href="gallery.html">风筝图鉴</a>
+          <a href="history.html">纸鸢小史</a>
+          <a href="game.html">风筝小游戏</a>
+          <a href="quiz.html">趣味问答</a>
+          <a href="glossary.html">术语词典</a>
+        </nav>
+        <div class="actions">
+          <button type="button" class="sound" aria-pressed="false" title="播放或暂停风铃声">
+            <svg
+              aria-hidden="true"
+              class="icon wave"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-7v4" />
+            </svg>
+            <span>听风</span>
+          </button>
+          <a class="try" href="fly.html">
+            <svg
+              aria-hidden="true"
+              class="icon kite"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m3 8 14-5 4 10-13 5Zm0 0 18 5M17 3 8 18c-1 3 3 4 5 2s4-1 4 1" />
+            </svg>
+            放飞纸鸢
+          </a>
+          <button type="button" class="menu" aria-label="切换导航" aria-expanded="false" aria-controls="nav">
+            <svg
+              aria-hidden="true"
+              class="icon menu"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 7h20M2 17h20" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <audio id="wind" preload="none" loop><source src="media/wind.mp3" type="audio/mpeg" /><source src="media/wind.wav" type="audio/wav" /></audio>
+    <main id="main">
+      <section class="mast">
+        <div class="wrap">
+          <span class="eyebrow">潍坊风筝 · 四艺工坊</span>
+          <h1><img src="images/workshop.webp" alt="扎糊绘放" /></h1>
+          <p>选一门手艺，看看竹与纸是怎么飞起来的。</p>
+          <div class="mast-index" role="navigation" aria-label="四艺索引">
+            <a href="#popbook" data-art="0" aria-label="翻到第一艺（扎）：选竹骨"><span class="mi-char" aria-hidden="true">选</span><span class="mi-note" aria-hidden="true">竹骨</span></a>
+            <a href="#popbook" data-art="1" aria-label="翻到第二艺（糊）：裱素纸"><span class="mi-char" aria-hidden="true">裱</span><span class="mi-note" aria-hidden="true">素纸</span></a>
+            <a href="#popbook" data-art="2" aria-label="翻到第三艺（绘）：描彩纹"><span class="mi-char" aria-hidden="true">描</span><span class="mi-note" aria-hidden="true">彩纹</span></a>
+            <a href="#popbook" data-art="3" aria-label="翻到第四艺（放）：借好风"><span class="mi-char" aria-hidden="true">借</span><span class="mi-note" aria-hidden="true">好风</span></a>
+          </div>
+          <div class="mast-motto">
+            <span class="mast-motto-text">竹为骨，纸为衣，彩为魂，风为翼</span>
+            <span class="motto-seal" role="img" aria-label="鸢野工坊印">鸢野工坊</span>
+          </div>
+        </div>
+        <div class="mast-fish" aria-hidden="true">
+          <img src="images/fish.webp" alt="" draggable="false" />
+        </div>
+        <a class="folio-cue" href="#popbook" aria-label="向下翻到四艺立体书">
+          <span>向下 · 翻开立体书</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6" /></svg>
+        </a>
+      </section>
+
+      <!-- ===== 四艺立体书：扎 / 糊 / 绘 / 放 四页 CSS 3D 翻页书 ===== -->
+      <section class="bk" id="popbook" aria-labelledby="bkTitle" data-page="0">
+        <div class="bk-bg" aria-hidden="true"></div>
+        <div class="bk-motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+        <!-- 纸雕图形符号 -->
+        <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+          <defs>
+            <symbol id="s-sun" viewBox="0 0 220 220">
+              <g fill="none" stroke="#d39136" stroke-width="5" stroke-linecap="round">
+                <path d="M110 8v22M110 190v22M8 110h22M190 110h22M38 38l15 15M167 167l15 15M182 38l-15 15M53 167l-15 15M69 20l8 20M151 20l-8 20M20 69l20 8M200 69l-20 8M20 151l20-8M200 151l-20-8M69 200l8-20M151 200l-8-20"/>
+              </g>
+              <circle cx="110" cy="110" r="66" fill="#f1bf62" stroke="#b9792f" stroke-width="3.5"/>
+              <circle cx="110" cy="110" r="52" fill="none" stroke="#f9dfa4" stroke-width="2.4" stroke-dasharray="2 7" stroke-linecap="round"/>
+              <path d="M85 113c7-9 18-9 25 0 8-9 19-9 26 0" fill="none" stroke="#b9792f" stroke-width="3.2" stroke-linecap="round" opacity=".75"/>
+            </symbol>
+            <symbol id="s-cloud" viewBox="0 0 240 120">
+              <path d="M35 101c-17 0-28-11-28-25s12-24 28-22c2-21 21-36 42-31 9-18 35-22 50-8 18-12 47-4 51 21 20 1 35 12 35 32s-15 33-35 33Z" fill="#f5e8cc" stroke="#aa8d5d" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M42 99h156" stroke="#d5bf94" stroke-width="3" stroke-linecap="round"/>
+            </symbol>
+            <symbol id="s-sheet" viewBox="0 0 240 220">
+              <path d="M28 204 44 28l160-12 18 188-32-11-28 17-34-13-33 15-31-13Z" fill="#f8eed7" stroke="#9e7f52" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M52 54c45 12 93 10 142-3M48 90c54 13 102 11 150-2M48 126c51 12 100 10 148-2M46 162c48 11 96 9 146-1" stroke="#d4bd94" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path d="M111 39c8 45 10 91 4 141" stroke="#b79b6c" stroke-width="2" stroke-dasharray="3 7" fill="none"/>
+            </symbol>
+            <symbol id="s-bowl" viewBox="0 0 190 170">
+              <ellipse cx="82" cy="146" rx="60" ry="11" fill="#1c3a31" opacity=".16"/>
+              <path d="M22 86h120c-4 35-25 57-60 57S26 121 22 86Z" fill="#e9efe7" stroke="#375f56" stroke-width="3.5" stroke-linejoin="round"/>
+              <ellipse cx="82" cy="86" rx="60" ry="15" fill="#f4e4bd" stroke="#375f56" stroke-width="3.5"/>
+              <path d="M57 80c12-8 28-8 40 1" fill="none" stroke="#caa766" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M86 86c4-5 11-5 14 0" fill="none" stroke="#fff9e9" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M36 96c10 20 27 31 46 31s36-11 46-31" fill="none" stroke="#5d89a3" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M98 74 156 23" stroke="#9a6a3d" stroke-width="8" stroke-linecap="round"/>
+              <path d="M90 82c4-8 12-14 19-13l17 16c-1 8-8 16-16 20Z" fill="#e4c379" stroke="#6a4a28" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M121 71c8 7 16 17 19 26" stroke="#6a4a28" stroke-width="2" fill="none"/>
+            </symbol>
+            <symbol id="s-palette" viewBox="0 0 250 175">
+              <path d="M27 94c0-44 44-73 96-73 49 0 96 24 96 63 0 31-25 46-49 46-18 0-27 7-27 20 0 11-9 18-25 18-50 0-91-29-91-74Z" fill="#e7cd9c" stroke="#6f4d2c" stroke-width="3.5" stroke-linejoin="round"/>
+              <ellipse cx="70" cy="116" rx="14" ry="10" fill="#f6ecd4" stroke="#6f4d2c" stroke-width="3"/>
+              <circle cx="96" cy="55" r="17" fill="#c4412b" stroke="#6f4d2c" stroke-width="2.5"/>
+              <circle cx="138" cy="45" r="15" fill="#e4aa38" stroke="#6f4d2c" stroke-width="2.5"/>
+              <circle cx="177" cy="63" r="14" fill="#2b7d7c" stroke="#6f4d2c" stroke-width="2.5"/>
+              <circle cx="169" cy="101" r="13" fill="#f0ddae" stroke="#6f4d2c" stroke-width="2.5"/>
+              <circle cx="55" cy="75" r="12" fill="#709557" stroke="#6f4d2c" stroke-width="2.5"/>
+              <path d="M196 144 240 42" stroke="#7e562f" stroke-width="8" stroke-linecap="round"/>
+              <path d="M186 152c7-10 17-14 24-9l-8 26c-8 3-16-2-16-17Z" fill="#c4412b" stroke="#6f4d2c" stroke-width="2.5" stroke-linejoin="round"/>
+            </symbol>
+            <symbol id="s-brush" viewBox="0 0 70 300">
+              <path d="M28 12h14l6 20-8 196H30L22 32Z" fill="#a44a2f" stroke="#532b1c" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M24 56h22M26 228h18" stroke="#e9c378" stroke-width="4"/>
+              <path d="M26 228h18c3 24 5 42-3 60-5 11-9 12-12 0-5-20-5-39-3-60Z" fill="#2b2a24" stroke="#532b1c" stroke-width="3"/>
+              <path d="M28 248c4 22 6 35 1 52" stroke="#55534a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            </symbol>
+            <symbol id="s-reel" viewBox="0 0 240 180">
+              <circle cx="86" cy="86" r="64" fill="#d59b4b" stroke="#64401f" stroke-width="4"/>
+              <circle cx="86" cy="86" r="44" fill="#f0d59e" stroke="#64401f" stroke-width="3"/>
+              <g stroke="#9c6b34" stroke-width="6" stroke-linecap="round">
+                <path d="M86 44v84M44 86h84M56 56l60 60M116 56l-60 60"/>
+              </g>
+              <circle cx="86" cy="86" r="11" fill="#c5422a" stroke="#64401f" stroke-width="3"/>
+              <path d="M128 123c34 10 58 24 108 30" fill="none" stroke="#f7e4b8" stroke-width="3" stroke-linecap="round"/>
+            </symbol>
+            <symbol id="s-hills" viewBox="0 0 460 160">
+              <path d="M0 150V88c50-40 95-45 145-12 45-52 105-68 160-18 54-34 110-26 155 12v80Z" fill="#6d9570" stroke="#21463b" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M0 158V116c55-25 106-24 155-2 60-39 122-37 174-5 48-25 94-24 131 5v44Z" fill="#3d705d" stroke="#21463b" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M0 160v-22c70-16 125-14 185 8 80-24 171-24 275-2v16Z" fill="#efc36f" stroke="#8b5f2f" stroke-width="2.5" stroke-linejoin="round"/>
+            </symbol>
+            <symbol id="s-grass" viewBox="0 0 180 150">
+              <g stroke="#254b3e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M28 144c0-45 6-78 20-105-2 43 3 77 11 105Z" fill="#4d7d61"/>
+                <path d="M56 145c8-35 22-63 44-88-13 34-19 63-20 88Z" fill="#7aa175"/>
+                <path d="M92 145c-3-38 4-77 22-108 0 42 3 78 8 108Z" fill="#3c6d5a"/>
+                <path d="M122 145c12-28 27-47 48-61-15 23-25 43-31 61Z" fill="#6d9a73"/>
+              </g>
+              <g fill="#f0c267" stroke="#8d652d" stroke-width="2">
+                <circle cx="42" cy="54" r="7"/><circle cx="115" cy="43" r="7"/><circle cx="150" cy="91" r="6"/>
+              </g>
+            </symbol>
+            <symbol id="s-knot" viewBox="0 0 160 120">
+              <path d="M80 60c-16-28-55-40-64-11-6 20 23 35 64 11Zm0 0c16-28 55-40 64-11 6 20-23 35-64 11Zm0 0c-15 18-29 37-24 52 6 12 19 7 24-9 5 16 18 21 24 9 5-15-9-34-24-52Z" fill="#c8402a" stroke="#6f2117" stroke-width="3.5" stroke-linejoin="round"/>
+              <circle cx="80" cy="62" r="12" fill="#e7b34e" stroke="#6f2117" stroke-width="3"/>
+            </symbol>
+            <symbol id="s-birds" viewBox="0 0 200 90">
+              <g fill="none" stroke="#345e52" stroke-width="4" stroke-linecap="round">
+                <path d="M20 50c12-14 24-14 34 0 10-14 22-14 34 0"/>
+                <path d="M92 28c10-12 20-12 28 0 8-12 18-12 28 0"/>
+                <path d="M132 64c9-11 18-11 25 0 7-11 16-11 25 0"/>
+              </g>
+            </symbol>
+            <symbol id="s-blossom" viewBox="0 0 150 150">
+              <g fill="#cf432c" stroke="#762316" stroke-width="3" stroke-linejoin="round">
+                <path d="M75 74c-13-23-38-31-44-15-5 13 17 27 44 15Z"/>
+                <path d="M75 74c13-23 38-31 44-15 5 13-17 27-44 15Z"/>
+                <path d="M75 74c-22-7-44 3-40 17 4 12 25 6 40-17Z"/>
+                <path d="M75 74c22-7 44 3 40 17-4 12-25 6-40-17Z"/>
+                <path d="M75 74c-2 24 2 48 15 49 9 0 5-23-15-49Z"/>
+              </g>
+              <circle cx="75" cy="75" r="14" fill="#e9b64d" stroke="#762316" stroke-width="3"/>
+              <g fill="#e9b64d">
+                <circle cx="75" cy="61" r="3"/><circle cx="88" cy="70" r="3"/><circle cx="86" cy="84" r="3"/><circle cx="64" cy="84" r="3"/><circle cx="62" cy="70" r="3"/>
+              </g>
+            </symbol>
+          </defs>
+        </svg>
+
+        <div class="bk-head">
+          <div class="bk-brand">
+            <span class="bk-mark" aria-hidden="true">鸢</span>
+            <div>
+              <b>四艺立体书</b>
+              <small>THE KITE FOLIO · 鸢野</small>
+            </div>
+          </div>
+          <div class="bk-tools" aria-label="立体书工具">
+            <button type="button" class="bk-tool bk-tool-reset" id="bkReset" title="让立体书回到正中视角">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg>
+              <span>回正</span>
+            </button>
+            <button type="button" class="bk-tool bk-sound" id="bkSound" aria-pressed="false" aria-label="开启翻页纸声">
+              <svg class="bk-ic-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Zm12-1 5 6m0-6-5 6"/></svg>
+              <svg class="bk-ic-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Zm12-2c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/></svg>
+              <span>翻页声</span>
+            </button>
+            <a class="bk-tool bk-tool-read" href="#workbook">图解细读</a>
+          </div>
+        </div>
+
+        <div class="bk-copy">
+          <div class="bk-eyebrow"><span></span><b id="bkFolio">第 1 艺 / 04 · 骨架</b></div>
+          <h2 id="bkTitle">给风一副骨架</h2>
+          <p class="bk-sub" id="bkSub">选竹 · 劈篾 · 弯弧 · 扎线</p>
+          <p class="bk-hint" id="bkHint">按住纸页向左拖，给骨架上第一层纸衣。</p>
+        </div>
+
+        <div class="bk-arena" id="bkArena" tabindex="0" role="group" aria-roledescription="立体翻页书" aria-label="四艺立体书，左右拖动纸页翻页">
+          <div class="bk-shadow" aria-hidden="true"></div>
+          <div class="bk-scene" aria-hidden="true">
+            <div class="bk-book" id="bkBook">
+              <div class="bk-board bk-board-l"></div>
+              <div class="bk-board bk-board-r"></div>
+              <div class="bk-spine"></div>
+
+              <!-- 底页 · 左：扎的扉页 -->
+              <div class="bk-base bk-base-l">
+                <div class="bk-face bk-front pg-left" data-spread="0">
+                  <div class="bk-paper">
+                    <span class="pg-wm"><img src="images/step1.webp" alt="" /></span>
+                    <div class="pg-body">
+                      <div class="pg-kicker"><span>卷一 · 四艺读本</span><i>01</i></div>
+                      <h3 class="pg-title">给风<br />一副骨架</h3>
+                      <p class="pg-desc">选竹、劈篾，先让两边的力气相等。骨架周正，纸鸢才有迎风的底气。</p>
+                      <div class="pg-metrics"><span>选竹</span><span>劈篾</span><span>弯弧</span><span>扎线</span></div>
+                      <div class="pg-foot"><span>扎</span><b>竹篾 · 棉线</b></div>
+                    </div>
+                  </div>
+                  <div class="bk-popups">
+                    <div class="pk pk-sun" style="--x: 78%; --y: 65%; --w: 60%; --h: 62%; --ang: -64deg; --pz: 2px">
+                      <svg class="pk-art pk-bob-slow" viewBox="0 0 220 220"><use href="#s-sun" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 34%; --y: 41%; --w: 38%; --h: 18%; --ang: -50deg; --pz: 1px; --rz: -4deg">
+                      <svg class="pk-art pk-cloud-drift" viewBox="0 0 240 120"><use href="#s-cloud" /></svg>
+                    </div>
+                    <div class="pk pk-card" style="--x: 24%; --y: 82%; --w: 46%; --h: 32%; --ang: -66deg; --pz: 12px; --rz: -4deg">
+                      <div class="pk-card-in"><small>诀窍 01</small><strong>先托正中</strong><span>两头轻重相等，回弹才会相近。</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-shade"></div>
+                </div>
+              </div>
+
+              <!-- 底页 · 右：放的收卷页 -->
+              <div class="bk-base bk-base-r">
+                <div class="bk-face bk-front pg-right" data-spread="3">
+                  <div class="bk-paper">
+                    <span class="pg-wm"><img src="images/step4.webp" alt="" /></span>
+                    <div class="pg-body">
+                      <div class="pg-kicker"><i>04</i><span>放 · 入云</span></div>
+                      <h3 class="pg-title">一线在手，<br />把春天放高</h3>
+                      <p class="pg-desc">感受风从背后吹来，让助手轻托纸鸢，待风托住纸面，再逐步放线。风大或雷雨即停。</p>
+                      <div class="pg-metrics"><span>顺风</span><span>慢放</span><span>稳收</span></div>
+                      <div class="pg-foot"><b>四艺既成 · 纸鸢入云</b><span>鸢</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-popups">
+                    <div class="pk" style="--x: 78%; --y: 53%; --w: 58%; --h: 26%; --ang: -52deg; --pz: 0px; --rz: 2deg">
+                      <svg class="pk-art pk-cloud-drift" viewBox="0 0 240 120"><use href="#s-cloud" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 23%; --y: 44%; --w: 42%; --h: 19%; --ang: -50deg; --pz: 2px; --rz: -4deg">
+                      <svg class="pk-art pk-cloud-drift" style="animation-delay: -3.4s" viewBox="0 0 240 120"><use href="#s-cloud" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 68%; --y: 44%; --w: 32%; --h: 16%; --ang: -58deg; --pz: 10px">
+                      <svg class="pk-art" viewBox="0 0 200 90"><use href="#s-birds" /></svg>
+                    </div>
+                    <div class="pk pk-fly" style="--x: 46%; --y: 75%; --w: 74%; --h: 76%; --ang: -68deg; --pz: 24px">
+                      <img class="pk-art pk-bob" src="images/swallow.webp" alt="" />
+                    </div>
+                    <div class="pk" style="--x: 16%; --y: 89%; --w: 35%; --h: 34%; --ang: -70deg; --pz: 22px; --rz: -2deg">
+                      <svg class="pk-art" viewBox="0 0 240 180"><use href="#s-reel" /></svg>
+                    </div>
+                    <div class="pk pk-card" style="--x: 85%; --y: 82%; --w: 29%; --h: 31%; --ang: -70deg; --pz: 26px; --rz: 5deg">
+                      <div class="pk-card-in"><small>收放</small><strong>线松收一收</strong><span>风大或雷雨就停线。</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-shade"></div>
+                </div>
+              </div>
+
+              <!-- 叶片 2 · 前：绘 / 后：放 -->
+              <div class="bk-leaf" data-leaf="2">
+                <div class="bk-face bk-front pg-right" data-spread="2">
+                  <div class="bk-paper">
+                    <span class="pg-wm"><img src="images/step3.webp" alt="" /></span>
+                    <div class="pg-body">
+                      <div class="pg-kicker"><i>03</i><span>绘 · 设色</span></div>
+                      <h3 class="pg-title">一半墨稿，<br />一半春风</h3>
+                      <p class="pg-desc">墨线定轮廓，重彩分远近；升到天上，先被看见的是色块与轮廓。</p>
+                      <div class="pg-metrics"><span>朱砂</span><span>石青</span><span>藤黄</span><span>松绿</span></div>
+                      <div class="pg-foot"><b>轮廓鲜明，疏密有致</b><span>绘</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-popups">
+                    <div class="pk" style="--x: 74%; --y: 64%; --w: 64%; --h: 72%; --ang: -66deg; --pz: 0px">
+                      <svg class="pk-art pk-bob-slow" viewBox="0 0 220 220"><use href="#s-sun" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 52%; --y: 84%; --w: 102%; --h: 74%; --ang: -66deg; --pz: 14px">
+                      <img class="pk-art pk-bob" src="images/craft.webp" alt="" />
+                    </div>
+                    <div class="pk" style="--x: 10%; --y: 85%; --w: 11%; --h: 58%; --ang: -58deg; --pz: 28px; --rz: -16deg">
+                      <svg class="pk-art" viewBox="0 0 70 300"><use href="#s-brush" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 86%; --y: 56%; --w: 22%; --h: 21%; --ang: -62deg; --pz: 24px; --rz: 8deg">
+                      <svg class="pk-art pk-bob" viewBox="0 0 150 150"><use href="#s-blossom" /></svg>
+                    </div>
+                  </div>
+                  <div class="bk-shade"></div>
+                </div>
+                <div class="bk-face bk-back pg-left" data-spread="3">
+                  <div class="bk-paper">
+                    <span class="pg-wm"><img src="images/step4.webp" alt="" /></span>
+                    <div class="pg-body">
+                      <div class="pg-kicker"><span>卷四 · 放</span><i>04</i></div>
+                      <h3 class="pg-title">在风里<br />找平衡</h3>
+                      <p class="pg-desc">选开阔草地，背风而立；等风托住纸面再逐步放线。线松收一收，遇雷雨就停。</p>
+                      <div class="pg-metrics"><span>远离电线</span><span>远离道路</span><span>开阔草地</span></div>
+                      <div class="pg-foot"><span>放</span><b>提线 · 线轮</b></div>
+                    </div>
+                  </div>
+                  <div class="bk-popups">
+                    <div class="pk" style="--x: 73%; --y: 65%; --w: 62%; --h: 66%; --ang: -64deg; --pz: 0px">
+                      <svg class="pk-art pk-bob-slow" viewBox="0 0 220 220"><use href="#s-sun" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 72%; --y: 52%; --w: 58%; --h: 24%; --ang: -52deg; --pz: 2px; --rz: 2deg">
+                      <svg class="pk-art pk-cloud-drift" viewBox="0 0 240 120"><use href="#s-cloud" /></svg>
+                    </div>
+                    <div class="pk pk-card" style="--x: 25%; --y: 79%; --w: 43%; --h: 33%; --ang: -68deg; --pz: 18px; --rz: -4deg">
+                      <div class="pk-card-in"><small>起飞</small><strong>背风而立</strong><span>等风托住纸面，再慢慢放线。</span></div>
+                    </div>
+                    <div class="pk" style="--x: 52%; --y: 91%; --w: 112%; --h: 38%; --ang: -50deg; --pz: 6px">
+                      <svg class="pk-art" viewBox="0 0 460 160"><use href="#s-hills" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 84%; --y: 90%; --w: 22%; --h: 30%; --ang: -62deg; --pz: 16px">
+                      <svg class="pk-art" viewBox="0 0 180 150"><use href="#s-grass" /></svg>
+                    </div>
+                  </div>
+                  <div class="bk-shade"></div>
+                </div>
+              </div>
+
+              <!-- 叶片 1 · 前：糊 / 后：绘 -->
+              <div class="bk-leaf" data-leaf="1">
+                <div class="bk-face bk-front pg-right" data-spread="1">
+                  <div class="bk-paper">
+                    <span class="pg-wm"><img src="images/step2.webp" alt="" /></span>
+                    <div class="pg-body">
+                      <div class="pg-kicker"><i>02</i><span>糊 · 纸衣</span></div>
+                      <h3 class="pg-title">留一圈边，<br />薄薄地糊</h3>
+                      <p class="pg-desc">纸边翻过竹条，用排刷轻轻按平；太紧牵扯骨架，太松容易兜出深褶。</p>
+                      <div class="pg-metrics"><span>贴合平展</span><span>松紧一致</span></div>
+                      <div class="pg-foot"><b>糨糊涂薄，自然阴干</b><span>糊</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-popups">
+                    <div class="pk" style="--x: 79%; --y: 57%; --w: 30%; --h: 42%; --ang: -62deg; --pz: 0px; --rz: 8deg">
+                      <svg class="pk-art" viewBox="0 0 240 220"><use href="#s-sheet" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 52%; --y: 84%; --w: 100%; --h: 72%; --ang: -65deg; --pz: 10px">
+                      <img class="pk-art" src="images/paper.svg" alt="" />
+                    </div>
+                    <div class="pk" style="--x: 15%; --y: 86%; --w: 34%; --h: 34%; --ang: -68deg; --pz: 22px; --rz: -3deg">
+                      <svg class="pk-art" viewBox="0 0 190 170"><use href="#s-bowl" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 92%; --y: 84%; --w: 10%; --h: 50%; --ang: -60deg; --pz: 30px; --rz: 13deg">
+                      <svg class="pk-art" viewBox="0 0 70 300"><use href="#s-brush" /></svg>
+                    </div>
+                  </div>
+                  <div class="bk-shade"></div>
+                </div>
+                <div class="bk-face bk-back pg-left" data-spread="2">
+                  <div class="bk-paper">
+                    <span class="pg-wm"><img src="images/step3.webp" alt="" /></span>
+                    <div class="pg-body">
+                      <div class="pg-kicker"><span>卷三 · 绘</span><i>03</i></div>
+                      <h3 class="pg-title">把花画给<br />天空看</h3>
+                      <p class="pg-desc">先用大块的红、黄、绿安排主次，再用墨线隔开颜色，最后添上翎毛与花蕊。</p>
+                      <div class="pg-swatches" aria-hidden="true"><i style="background: #c5412b"></i><i style="background: #e4aa38"></i><i style="background: #2b7d7c"></i><i style="background: #6c9363"></i><i style="background: #f1e2c1"></i></div>
+                      <div class="pg-foot"><span>绘</span><b>毛笔 · 颜料</b></div>
+                    </div>
+                  </div>
+                  <div class="bk-popups">
+                    <div class="pk pk-draw-palette" style="--x: 70%; --y: 88%; --w: 52%; --h: 40%; --ang: -62deg; --pz: 12px; --rz: -4deg">
+                      <svg class="pk-art" viewBox="0 0 250 175"><use href="#s-palette" /></svg>
+                    </div>
+                    <div class="pk pk-draw-stamp" style="--x: 86%; --y: 48%; --w: 17%; --h: 21%; --ang: -64deg; --pz: 6px; --rz: 5deg">
+                      <div class="pk-stamp"><img src="images/step3.webp" alt="" /></div>
+                    </div>
+                    <div class="pk pk-draw-card" style="--x: 26%; --y: 86%; --w: 38%; --h: 28%; --ang: -68deg; --pz: 22px; --rz: 3deg">
+                      <div class="pk-card-in"><small>设色</small><strong>先大块，后细笔</strong><span>红黄绿分主次，墨线隔开颜色。</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-shade"></div>
+                </div>
+              </div>
+
+              <!-- 叶片 0 · 前：扎 / 后：糊 -->
+              <div class="bk-leaf" data-leaf="0">
+                <div class="bk-face bk-front pg-right" data-spread="0">
+                  <div class="bk-paper">
+                    <span class="pg-wm"><img src="images/step1.webp" alt="" /></span>
+                    <div class="pg-body">
+                      <div class="pg-kicker"><i>01</i><span>扎 · 竹骨</span></div>
+                      <h3 class="pg-title">先立骨，<br />再迎风</h3>
+                      <p class="pg-desc">依图样弯出弧线，用细线绑扎交点；左右弹性相近，风才托得稳。</p>
+                      <div class="pg-metrics"><span>骨架周正</span><span>左右均衡</span></div>
+                      <div class="pg-foot"><b>骨架周正，左右均衡</b><span>扎</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-popups">
+                    <div class="pk" style="--x: 77%; --y: 63%; --w: 70%; --h: 76%; --ang: -66deg; --pz: 0px">
+                      <svg class="pk-art pk-bob-slow" viewBox="0 0 220 220"><use href="#s-sun" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 16%; --y: 45%; --w: 42%; --h: 20%; --ang: -50deg; --pz: 2px; --rz: 2deg">
+                      <svg class="pk-art pk-cloud-drift" viewBox="0 0 240 120"><use href="#s-cloud" /></svg>
+                    </div>
+                    <div class="pk pk-card" style="--x: 16%; --y: 80%; --w: 33%; --h: 31%; --ang: -68deg; --pz: 18px; --rz: -6deg">
+                      <div class="pk-card-in"><small>材料</small><strong>竹篾 · 棉线</strong><span>匀直，有韧性。</span></div>
+                    </div>
+                    <div class="pk" style="--x: 52%; --y: 84%; --w: 102%; --h: 72%; --ang: -66deg; --pz: 10px">
+                      <img class="pk-art" src="images/bones.svg" alt="" />
+                    </div>
+                    <div class="pk" style="--x: 49%; --y: 69%; --w: 17%; --h: 21%; --ang: -56deg; --pz: 26px; --rz: 7deg">
+                      <svg class="pk-art" viewBox="0 0 160 120"><use href="#s-knot" /></svg>
+                    </div>
+                    <div class="pk pk-card" style="--x: 85%; --y: 83%; --w: 29%; --h: 29%; --ang: -70deg; --pz: 20px; --rz: 5deg">
+                      <div class="pk-card-in"><small>要领</small><strong>左右同弧</strong><span>弹性相近，受力才匀。</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-shade"></div>
+                </div>
+                <div class="bk-face bk-back pg-left" data-spread="1">
+                  <div class="bk-paper">
+                    <span class="pg-wm"><img src="images/step2.webp" alt="" /></span>
+                    <div class="pg-body">
+                      <div class="pg-kicker"><span>卷二 · 糊</span><i>02</i></div>
+                      <h3 class="pg-title">给骨架<br />穿纸衣</h3>
+                      <p class="pg-desc">蒙面前先比轮廓，沿边多留一圈；糨糊涂薄，纸边翻过竹条，按牢等它干透。</p>
+                      <div class="pg-metrics"><span>比形</span><span>留边</span><span>薄浆</span><span>绷平</span></div>
+                      <div class="pg-foot"><span>糊</span><b>绵纸 · 糨糊</b></div>
+                    </div>
+                  </div>
+                  <div class="bk-popups">
+                    <div class="pk" style="--x: 70%; --y: 49%; --w: 52%; --h: 24%; --ang: -52deg; --pz: 0px; --rz: -3deg">
+                      <svg class="pk-art pk-cloud-drift" viewBox="0 0 240 120"><use href="#s-cloud" /></svg>
+                    </div>
+                    <div class="pk" style="--x: 72%; --y: 84%; --w: 64%; --h: 56%; --ang: -62deg; --pz: 4px; --rz: 4deg">
+                      <svg class="pk-art" viewBox="0 0 240 220"><use href="#s-sheet" /></svg>
+                    </div>
+                    <div class="pk pk-card" style="--x: 27%; --y: 81%; --w: 46%; --h: 33%; --ang: -66deg; --pz: 16px; --rz: -3deg">
+                      <div class="pk-card-in"><small>诀窍 02</small><strong>边留一圈</strong><span>多留窄边，才好翻过竹条。</span></div>
+                    </div>
+                  </div>
+                  <div class="bk-shade"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bk-drag-cue" aria-hidden="true"><span>←</span> 按住纸页拖动翻页 <span>→</span></div>
+        </div>
+
+        <div class="bk-bottom">
+          <div class="bk-note">
+            <div class="bk-smallcap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-7 1-13 4-15 10-1 3 0 5 2 6 1-5 5-9 9-11-3 4-5 7-5 11 6-1 10-6 9-16Z"/></svg>
+              四艺手记 · <b id="bkNoteTag">扎</b>
+            </div>
+            <p id="bkNoteText">先选匀直竹条，从正中托起看两头是否平衡；再弯出相近的弧度，用细线扎牢交点。看似对称的翅膀，还要有相近的回弹。</p>
+            <button type="button" class="bk-read" id="bkRead" aria-haspopup="dialog">
+              细读这一页
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5c3-1 6-.7 8 1 2-1.7 5-2 8-1v13c-3-1-6-.7-8 1-2-1.7-5-2-8-1v-13Zm8 1v13"/></svg>
+            </button>
+          </div>
+
+          <div class="bk-transport" role="group" aria-label="立体书翻页控制">
+            <div class="bk-turnlabel"><span id="bkTurnHint">按住纸页左右拖动</span><b id="bkCounter">01 / 04</b></div>
+            <div class="bk-railrow">
+              <button type="button" class="bk-arrow" id="bkPrev" aria-label="上一艺">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+              </button>
+              <div class="bk-rail">
+                <span class="bk-track" aria-hidden="true"></span>
+                <span class="bk-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <input class="bk-scrub" id="bkScrub" type="range" min="0" max="3" step="0.01" value="0" aria-label="翻页进度，共四艺" />
+              </div>
+              <button type="button" class="bk-arrow" id="bkNext" aria-label="下一艺">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+            <div class="bk-jumps" role="group" aria-label="跳到某一艺">
+              <button type="button" class="bk-jump" data-go="0" aria-pressed="true"><b>01</b>扎</button>
+              <button type="button" class="bk-jump" data-go="1" aria-pressed="false"><b>02</b>糊</button>
+              <button type="button" class="bk-jump" data-go="2" aria-pressed="false"><b>03</b>绘</button>
+              <button type="button" class="bk-jump" data-go="3" aria-pressed="false"><b>04</b>放</button>
+            </div>
+          </div>
+        </div>
+
+        <dialog class="bk-modal" id="bkModal" aria-labelledby="bkModalTitle">
+          <div class="bk-modal-in">
+            <button type="button" class="bk-modal-close" id="bkModalClose" aria-label="关闭细读">×</button>
+            <div class="bk-modal-folio" id="bkModalFolio"></div>
+            <h3 id="bkModalTitle"></h3>
+            <p class="bk-modal-lead" id="bkModalLead"></p>
+            <div class="bk-modal-tools" id="bkModalTools"></div>
+            <ol class="bk-modal-steps" id="bkModalSteps"></ol>
+            <p class="bk-modal-tip" id="bkModalTip"></p>
+            <div class="bk-modal-foot">
+              <a class="bk-modal-fly" id="bkModalFly" href="fly.html">去放飞场试试 →</a>
+              <button type="button" class="bk-modal-next" id="bkModalNext">翻到下一艺 →</button>
+            </div>
+          </div>
+        </dialog>
+
+        <span class="sr" id="bkLive" role="status" aria-live="polite"></span>
+      </section>
+
+      <section class="wrap workshop" id="workbook" aria-labelledby="workbookTitle">
+        <div class="workshop-head">
+          <div>
+            <span class="eyebrow">四艺图解读本</span>
+            <h2 id="workbookTitle">一门一门，慢慢看</h2>
+          </div>
+          <p>立体书里看的是纸上的风景；下面这套分步图解，把每一艺的材料、手势和诀窍摊开来讲。</p>
+        </div>
+        <div class="tabs" role="group" aria-label="选择工序">
+          <button type="button" aria-pressed="true">01　扎</button>
+          <button type="button" aria-pressed="false">02　糊</button>
+          <button type="button" aria-pressed="false">03　绘</button>
+          <button type="button" aria-pressed="false">04　放</button>
+        </div>
+        <div aria-live="polite">
+          <article class="method">
+            <div class="demo d0">
+              <img class="glyph" src="images/step1.webp" alt="扎" />
+              <img class="model" src="images/bones.svg" alt="给风一副骨架示意图" />
+            </div>
+            <div>
+              <p class="small">第 1 艺　/　扎</p>
+              <h2>给风一副骨架</h2>
+              <strong>选竹、劈篾，先让两边的力气相等。</strong>
+              <p>
+                把一根竹条从正中托起，看看两头是否平衡。再轻轻压弯，比较两端的回弹。艺人把修好的竹篾依照图样弯成弧线，用细线扎牢交点。看似对称的翅膀，还要有相近的弹性。
+              </p>
+              <button type="button" class="more advance">
+                下一艺 · 糊
+                <svg
+                  aria-hidden="true"
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 12h18m-7-7 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </article>
+          <article class="method" hidden>
+            <div class="demo d1">
+              <img class="glyph" src="images/step2.webp" alt="糊" />
+              <img class="model" src="images/paper.svg" alt="给骨架穿纸衣示意图" />
+            </div>
+            <div>
+              <p class="small">第 2 艺　/　糊</p>
+              <h2>给骨架穿纸衣</h2>
+              <strong>留出包边的余量，把纸轻轻覆在骨架上。</strong>
+              <p>
+                蒙面之前，先把骨架放在纸上比一比，再沿着轮廓多留出窄窄的一圈。糨糊涂薄，纸边翻过竹条，按住，等它自然干透。绷得太紧会牵扯骨架，太松又容易兜出深褶。
+              </p>
+              <button type="button" class="more advance">
+                下一艺 · 绘
+                <svg
+                  aria-hidden="true"
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 12h18m-7-7 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </article>
+          <article class="method" hidden>
+            <div class="demo d2">
+              <img class="glyph" src="images/step3.webp" alt="绘" />
+              <div class="model paint">
+                <img src="images/swallow.webp" alt="牡丹沙燕单色与设色对照" />
+                <img src="images/swallow.webp" alt="" />
+              </div>
+              <div class="ink-row">
+                <label for="ink">拖动上色</label>
+                <input id="ink" type="range" min="0" max="100" value="50" />
+                <output for="ink">50%</output>
+              </div>
+            </div>
+            <div>
+              <p class="small">第 3 艺　/　绘</p>
+              <h2>把花画给天空看</h2>
+              <strong>墨线定轮廓，重彩分远近。</strong>
+              <p>
+                放在桌上看，一片花瓣可以画出许多层次；升到天上，细节却会慢慢融在一起。于是艺人先用大块的红、黄、绿安排主次，再用墨线隔开颜色，最后才添上翎毛和花蕊。有些工序也会先绘好纸面再裱糊。
+              </p>
+              <button type="button" class="more advance">
+                下一艺 · 放
+                <svg
+                  aria-hidden="true"
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 12h18m-7-7 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </article>
+          <article class="method" hidden>
+            <div class="demo d3">
+              <img class="glyph" src="images/step4.webp" alt="放" />
+              <img class="model" src="images/swallow.webp" alt="在风里找平衡示意图" />
+            </div>
+            <div>
+              <p class="small">第 4 艺　/　放</p>
+              <h2>在风里找平衡</h2>
+              <strong>拴好提线，等一个合适的风向。</strong>
+              <p>
+                选远离道路、电线和机场的开阔草地，遵守当地放飞规定。感受风从背后吹来，让助手轻托风筝，待风托住纸面，再逐步放线。线松时收一收，风势过大或遇雷雨就停止放飞。
+              </p>
+              <a class="btn" href="fly.html">
+                试试放飞
+                <svg
+                  aria-hidden="true"
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 12h18m-7-7 7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+        <table>
+          <caption>四艺小抄</caption>
+          <thead>
+            <tr>
+              <th scope="col">工序</th>
+              <th scope="col">材料与工具</th>
+              <th scope="col">要领</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">扎</th>
+              <td>竹篾、棉线</td>
+              <td>骨架周正，左右均衡</td>
+            </tr>
+            <tr>
+              <th scope="row">糊</th>
+              <td>绵纸、糨糊</td>
+              <td>贴合平展，松紧一致</td>
+            </tr>
+            <tr>
+              <th scope="row">绘</th>
+              <td>毛笔、颜料</td>
+              <td>轮廓鲜明，疏密有致</td>
+            </tr>
+            <tr>
+              <th scope="row">放</th>
+              <td>提线、线轮</td>
+              <td>顺势收放，注意安全</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="gloss-invite"><span>读到「提线」「哨口」不懂？</span><a href="glossary.html">翻开纸鸢术语小词典 →</a></p>
+      </section>
+    </main>
+    <footer id="folio-end">
+      <div class="wrap foot">
+        <span class="folio-end-kicker">尾声 · 卷终</span>
+        <a class="brand" href="index.html" aria-label="鸢野首页">
+          <img src="images/yuan.svg" alt="" />
+          <img src="images/wordmark.webp" alt="鸢野" />
+        </a>
+        <span class="folio-end-name">鸢野 · 潍坊风筝文化馆</span>
+        <p class="folio-end-motto">竹骨有度，纸衣有温，设色有光，放飞有风。</p>
+        <div class="folio-end-links">
+          <a href="index.html">回到首页</a>
+          <a href="glossary.html">术语小词典</a>
+          <a href="history.html#source">资料与创作说明</a>
+          <a class="top" href="#top">
+            回到封面
+            <svg
+              aria-hidden="true"
+              class="icon down"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 2v19m-6-6 6 6 6-6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <div id="notice" role="status"></div>
+  </body>
+</html>

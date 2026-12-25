@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f8f4e9" />
+    <title>趣味问答 · 鸢野</title>
+    <meta name="description" content="鸢野趣味问答：从风筝图鉴、四艺、纸鸢小史和放飞常识里随机抽十道题，四选一即刻解析，答一题，让纸鸢飞高一截。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="鸢野 · 潍坊风筝文化馆" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="趣味问答 · 鸢野" />
+    <meta property="og:description" content="鸢野趣味问答：从风筝图鉴、四艺、纸鸢小史和放飞常识里随机抽十道题，四选一即刻解析，答一题，让纸鸢飞高一截。" />
+    <meta property="og:image" content="images/spring.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"趣味问答 · 鸢野","description":"鸢野趣味问答：从风筝图鉴、四艺、纸鸢小史和放飞常识里随机抽十道题，四选一即刻解析，答一题，让纸鸢飞高一截。","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"鸢野 · 潍坊风筝文化馆"}}</script>
+    <link rel="icon" href="images/yuan.svg" />
+    <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/glossary.css">
+    <link rel="stylesheet" href="css/quiz.css" />
+    <script defer src="js/site.js"></script>
+    <script defer src="js/studio.js"></script>
+    <script defer src="js/glossary.js"></script>
+    <script defer src="js/quiz.js"></script>
+  </head>
+  <body id="top" class="quiz">
+    <a class="skip" href="#main">跳至正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="鸢野首页">
+          <img src="images/yuan.svg" alt="" />
+          <img src="images/wordmark.webp" alt="鸢野" />
+        </a>
+        <nav aria-label="主导航" id="nav">
+          <a href="index.html">首页</a>
+          <a href="craft.html">四艺工坊</a>
+          <a href="gallery.html">风筝图鉴</a>
+          <a href="history.html">纸鸢小史</a>
+          <a href="game.html">风筝小游戏</a>
+          <a href="quiz.html" aria-current="page">趣味问答</a>
+          <a href="glossary.html">术语词典</a>
+        </nav>
+        <div class="actions">
+          <button type="button" class="sound" aria-pressed="false" title="播放或暂停风铃声">
+            <svg
+              aria-hidden="true"
+              class="icon wave"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-7v4" />
+            </svg>
+            <span>听风</span>
+          </button>
+          <a class="try" href="fly.html">
+            <svg
+              aria-hidden="true"
+              class="icon kite"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m3 8 14-5 4 10-13 5Zm0 0 18 5M17 3 8 18c-1 3 3 4 5 2s4-1 4 1" />
+            </svg>
+            放飞纸鸢
+          </a>
+          <button type="button" class="menu" aria-label="切换导航" aria-expanded="false" aria-controls="nav">
+            <svg
+              aria-hidden="true"
+              class="icon menu"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 7h20M2 17h20" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <audio id="wind" preload="none" loop><source src="media/wind.mp3" type="audio/mpeg" /><source src="media/wind.wav" type="audio/wav" /></audio>
+    <main id="main">
+      <section class="mast quiz-mast" aria-label="趣味问答">
+        <div class="wrap quiz-mast-grid">
+          <div class="quiz-mast-copy">
+            <span class="eyebrow">鸢野问答 · 十题小试</span>
+            <h1 class="quiz-title"><img src="images/quiz.webp" alt="趣味问答" /><span class="quiz-seal" aria-hidden="true">问</span></h1>
+            <p>风里藏着多少纸鸢的小秘密？十道题，边答边把风筝送上青云。</p>
+            <div class="quiz-mast-tags">
+              <span>随机 10 题</span>
+              <span>四选一</span>
+              <span>即刻解析</span>
+              <span>最佳成绩 <b id="quizBestTop">--</b></span>
+            </div>
+          </div>
+          <div class="quiz-mast-art" aria-hidden="true">
+            <span class="quiz-sun"></span>
+            <img class="qm-kite k1" src="images/swallow.webp" alt="" />
+            <img class="qm-kite k2" src="images/butterfly.webp" alt="" />
+            <img class="qm-kite k3" src="images/fish.webp" alt="" />
+            <span class="quiz-art-note">答对一题 · 飞高一截</span>
+          </div>
+        </div>
+      </section>
+      <section class="wrap quiz-stage" id="quizApp" aria-label="趣味问答游戏">
+        <div class="quiz-layout">
+          <aside class="quiz-aside" aria-label="纸鸢放飞进度">
+            <div class="quiz-flight" id="quizFlight">
+              <div class="quiz-sky" aria-hidden="true">
+                <span class="qcloud c1"></span>
+                <span class="qcloud c2"></span>
+                <span class="qcloud c3"></span>
+                <span class="qhill h1"></span>
+                <span class="qhill h2"></span>
+                <span class="quiz-sky-mark" id="quizAltMark">0%</span>
+                <div class="quiz-kite" id="quizKite">
+                  <img src="images/swallow.webp" alt="" />
+                  <i class="quiz-kite-tail"></i>
+                </div>
+              </div>
+              <div class="quiz-flight-foot">
+                <span><small>纸鸢高度</small><b id="quizHeight">0%</b></span>
+                <span><small>当前得分</small><b id="quizScore">0</b></span>
+              </div>
+            </div>
+            <div class="quiz-record">
+              <span><small>答对</small><b id="quizRight">0 / 0</b></span>
+              <span><small>最高连对</small><b id="quizMaxStreak">0</b></span>
+              <span><small>最佳纪录</small><b id="quizBest">--</b></span>
+            </div>
+          </aside>
+          <section class="quiz-card" aria-label="题目卡">
+            <header class="quiz-top">
+              <span class="quiz-step" id="quizStep">准备开始</span>
+              <div class="quiz-bar" role="presentation"><i id="quizBar"></i></div>
+              <span class="quiz-combo" id="quizCombo" hidden>连对 0</span>
+            </header>
+            <div class="quiz-body" id="quizBody" aria-live="polite">
+              <div class="quiz-intro" data-quiz-view="start">
+                <span class="quiz-kicker">鸢野小考 · 十问</span>
+                <h2>风来了，<br class="quiz-br" />考考你对纸鸢知多少</h2>
+                <p>
+                  从图鉴、四艺、小史和放飞常识里随机抽 10 题。每题四选一，点选就判；答对一题，旁边那只纸鸢就飞高一截。
+                </p>
+                <ul class="quiz-rules">
+                  <li><b>10</b><span>道随机题</span></li>
+                  <li><b>4</b><span>个选项，<br class="quiz-br" />点选即判</span></li>
+                  <li><b>100</b><span>分满分，<br class="quiz-br" />记录最佳</span></li>
+                </ul>
+                <div class="quiz-intro-actions">
+                  <button type="button" class="btn quiz-start" id="quizStart" data-quiz-start>
+                    开始答题
+                    <svg
+                      aria-hidden="true"
+                      class="icon arrow"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M3 12h18m-7-7 7 7-7 7" />
+                    </svg>
+                  </button>
+                  <a class="more" href="gallery.html">先逛图鉴</a>
+                </div>
+                <noscript><p class="quiz-noscript">请开启 JavaScript 后再来答题。</p></noscript>
+              </div>
+            </div>
+            <footer class="quiz-foot">
+              <span>题目来自馆内图鉴、四艺、小史与放飞常识</span>
+              <span class="quiz-foot-mark" aria-hidden="true">鸢野 · 问</span>
+            </footer>
+          </section>
+        </div>
+        <div class="quiz-more">
+          <p>答完意犹未尽？</p>
+          <div class="quiz-more-links">
+            <a href="gallery.html">去风筝图鉴找答案</a>
+            <a href="craft.html">去四艺工坊做一只</a>
+            <a href="game.html">去玩纸鸢逐春</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <a class="brand" href="index.html" aria-label="鸢野首页">
+          <img src="images/yuan.svg" alt="" />
+          <img src="images/wordmark.webp" alt="鸢野" />
+        </a>
+        <span>鸢野 · 潍坊风筝文化馆</span>
+        <a href="glossary.html">术语小词典</a>
+        <a href="history.html#source">资料与创作说明</a>
+        <a class="top" href="#top">
+          回到顶部
+          <svg
+            aria-hidden="true"
+            class="icon down"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 2v19m-6-6 6 6 6-6" />
+          </svg>
+        </a>
+      </div>
+    </footer>
+    <div id="notice" role="status"></div>
+    <div class="quiz-confetti" id="quizConfetti" aria-hidden="true"></div>
+  </body>
+</html>
